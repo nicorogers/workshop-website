@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Start to invest: workshop beginnen met beleggen in Gent, met Raf en Sophie.">
+<title>Start to invest Gent</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one calm column; the three dates are the heart of the page */
+:root {
+  --bg: #f6f7f4;
+  --surface: #ffffff;
+  --ink: #1d2a26;
+  --muted: #56645f;
+  --line: #dde3dd;
+  --accent: #1f6b52;
+  --accent-ink: #ffffff;
+  --sun: #f2b632;
+  --display: "Bricolage Grotesque", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121816; --surface: #1a2320; --ink: #e8eeea; --muted: #a3b1ab;
+    --line: #2c3833; --accent: #5cc39a; --accent-ink: #0f1a16; --sun: #f2b632;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121816; --surface: #1a2320; --ink: #e8eeea; --muted: #a3b1ab;
+  --line: #2c3833; --accent: #5cc39a; --accent-ink: #0f1a16; --sun: #f2b632;
+  color-scheme: dark;
+}
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.6; }
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 48px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: 48px; }
+h1, h2 { font-family: var(--display); line-height: 1.1; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2.6rem, 9vw, 4rem); font-weight: 800; letter-spacing: -0.02em; }
+h1 span { box-shadow: inset 0 -0.28em 0 var(--sun); }
+h2 { font-size: 1.5rem; font-weight: 600; margin-bottom: 12px; }
+p { margin: 0; }
+.eyebrow { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+.lead { font-size: 1.15rem; color: var(--muted); margin-top: 16px; max-width: 34em; }
+ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+.dates { display: grid; gap: 12px; }
+.date { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.date strong { font-family: var(--display); font-size: 1.25rem; font-weight: 600; display: block; }
+.date small { color: var(--muted); font-size: 0.9rem; }
+.btn { background: var(--accent); color: var(--accent-ink); text-decoration: none; font-weight: 600;
+  padding: 10px 18px; border-radius: 8px; white-space: nowrap; }
+.btn:hover { filter: brightness(1.08); }
+.btn:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
+.facts { display: grid; grid-template-columns: max-content 1fr; gap: 6px 20px; }
+.facts dt { font-weight: 600; }
+.facts dd { margin: 0; color: var(--muted); }
+.note { font-size: 0.95rem; color: var(--muted); }
+footer { font-size: 0.9rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 20px; }
+@media (max-width: 440px) { .facts { grid-template-columns: 1fr; gap: 0; } .facts dd { margin-bottom: 8px; } }
+
+body { margin: 0; }
+</style>
+</head>
+<body>
+
+<main class="wrap">
+  <header>
+    <p class="eyebrow">Workshop in Gent</p>
+    <h1>Start to <span>invest</span></h1>
+    <p class="lead">Je wil beginnen met beleggen, maar je weet niet hoe. In anderhalf uur zet je samen met ons de eerste stap. Zonder vakjargon, zonder bankier.</p>
+  </header>
+
+  <section>
+    <h2>Voor wie?</h2>
+    <ul>
+      <li>Je bent tussen 20 en 50 jaar</li>
+      <li>Je hebt beslist dat je wil beleggen</li>
+      <li>Je hebt wat spaargeld, of je kan elke maand een bedrag opzij zetten</li>
+      <li>Je wil het zelf doen, niet via een bankier</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Wat leer je?</h2>
+    <ul>
+      <li>Waarom beleggen?</li>
+      <li>Waarom zelf en niet via een bankier?</li>
+      <li>Wat zijn de opties?</li>
+      <li>Hoe begin je concreet?</li>
+      <li>Risico en tijd</li>
+      <li>Kosten en taksen in België</li>
+      <li>Valkuilen</li>
+    </ul>
+    <p class="note" style="margin-top:12px">Interactief en simpel. Veel vragen, weinig slides.</p>
+  </section>
+
+  <section>
+    <h2>Met wie?</h2>
+    <p>Raf en Sophie, auteurs van het boek <em>10 jaar vroeger met pensioen</em>, geven de workshop.</p>
+    <p style="margin-top:8px">Nicolas, ondernemer en ervaren belegger, opent de avond met een korte intro.</p>
+  </section>
+
+  <section>
+    <h2>Kies je datum</h2>
+    <div class="dates">
+      <div class="date"><div><strong>Woensdag 24 februari 2027</strong><small>Max. 20 plaatsen</small></div><a class="btn" href="https://buy.stripe.com/test_dRm28t8hJeW58JY2Y0d3i00?locale=nl" target="_blank" rel="noopener">Inschrijven</a></div>
+      <div class="date"><div><strong>Woensdag 10 maart 2027</strong><small>Max. 20 plaatsen</small></div><a class="btn" href="https://buy.stripe.com/test_cNi9AVeG7aFPe4idCEd3i01?locale=nl" target="_blank" rel="noopener">Inschrijven</a></div>
+      <div class="date"><div><strong>Woensdag 24 maart 2027</strong><small>Max. 20 plaatsen</small></div><a class="btn" href="https://buy.stripe.com/test_cNi28teG7aFP7FU9mod3i02?locale=nl" target="_blank" rel="noopener">Inschrijven</a></div>
+    </div>
+    <p class="note" style="margin-top:12px">Je betaalt vooraf. Na je inschrijving bellen we je even op, zodat we weten wat jij wil leren.</p>
+  </section>
+
+  <section>
+    <h2>Praktisch</h2>
+    <dl class="facts">
+      <dt>Uur</dt><dd>Welkom vanaf 19u30, start om 20u stipt, einde om 21u30. Daarna kan je nog napraten.</dd>
+      <dt>Waar</dt><dd>Gent (adres volgt)</dd>
+      <dt>Prijs</dt><dd>€15, met een hapje en een drankje</dd>
+      <dt>Taal</dt><dd>Nederlands</dd>
+    </dl>
+  </section>
+
+  <footer>Vragen? Contactgegevens volgen.</footer>
+</main>
+
+</body>
+</html>
