@@ -53,6 +53,7 @@ ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
 .date small { color: var(--muted); font-size: 0.9rem; }
 .btn { background: var(--accent); color: var(--accent-ink); text-decoration: none; font-weight: 600;
   padding: 10px 18px; border-radius: 8px; white-space: nowrap; }
+.btn.full { background: var(--line); color: var(--muted); cursor: not-allowed; }
 .btn:hover { filter: brightness(1.08); }
 .btn:focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; }
 .facts { display: grid; grid-template-columns: max-content 1fr; gap: 6px 20px; }
@@ -107,6 +108,7 @@ body { margin: 0; }
   <section>
     <h2>Kies je datum</h2>
     <div class="dates">
+      <div class="date"><div><strong>Woensdag 17 februari 2027</strong><small>Max. 20 plaatsen</small></div><span class="btn full" aria-disabled="true">Volzet</span></div>
       <div class="date"><div><strong>Woensdag 24 februari 2027</strong><small>Max. 20 plaatsen</small></div><a class="btn" href="https://buy.stripe.com/dRm28t8hJeW58JY2Y0d3i00?locale=nl" target="_blank" rel="noopener">Inschrijven</a></div>
       <div class="date"><div><strong>Woensdag 10 maart 2027</strong><small>Max. 20 plaatsen</small></div><a class="btn" href="https://buy.stripe.com/cNi9AVeG7aFPe4idCEd3i01?locale=nl" target="_blank" rel="noopener">Inschrijven</a></div>
       <div class="date"><div><strong>Woensdag 24 maart 2027</strong><small>Max. 20 plaatsen</small></div><a class="btn" href="https://buy.stripe.com/cNi28teG7aFP7FU9mod3i02?locale=nl" target="_blank" rel="noopener">Inschrijven</a></div>
